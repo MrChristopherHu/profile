@@ -11,10 +11,10 @@ Questions? Want to connect? Email me at <b>[chu8@ua.edu](mailto:chu8@ua.edu)</b>
 
 ## Synopsis 
 
-My research and teaching are grounded in the social-cultural-philosophical-and-historical 
+My research and teaching are grounded in the social, cultural, philosophical, and historical 
 foundations of schooling and education. At the core of my research is an enduring
-interest in understanding why/how race matters and is so consequential in education. 
-In particular, I focus on Asian immigrant and Asian American communities, their perspectives on education, and
+interest in understanding the relationship between race and education. 
+In particular, I focus on Asian immigrant and Asian American communities and
 their racialization within educational contexts. My work also centers youth, parents, families, and community-based practices. 
 Themes throughout my work include racialization, space, power, and equity.
 I engage these questions through ethnographic, qualitative, and discourse analytic methods. 
