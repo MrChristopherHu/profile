@@ -16,19 +16,19 @@ foundations of schooling and education. At the core of my research is an endurin
 interest in understanding the relationship between race and education. 
 In particular, I focus on Asian immigrant and Asian American communities and
 their racialization within educational contexts. My work also centers youth, parents, families, and community-based practices. 
-Themes throughout my work include racialization, space, power, and equity.
+Themes throughout my work include racialization, space, power, and inequality.
 I engage these questions through ethnographic, qualitative, and discourse analytic methods. 
 
 ## Current Projects
 
-- **Education and the Pursuit of Success in a Chinese Immigrant Community:** My dissertation examines 
+- **Asian American Racialization and Education:** My first large-scale project examines 
 the collective cultural practices of a highly educated professional-class Chinese community in the 
-white affluent suburbs of NJ. My analysis focuses on how immigrant communities navigate racialized America and define
-what it means to be successful. I am currently in the process of revising this work into both journal articles and an eventual monograph. 
-- **School Segregation in the South:** I am undertaking a qualitative project that seeks to understand patterns of resegregation and
-white flight in the Deep South, specifically asking the discourses and practices that are employed to rationalize and justify resegregation. 
-- **Asian American Racialization in the South:** An additional project I am working on is understanding how Asian Americans navigate the racial binary
-in the South. I am interviewing university students, faculty, and local community members to better understand how people make sense of their place
-in the racial matrix and the specific contexts, experiences, and interactions that mediate this process. 
+white affluent suburbs of New Jersey. My analysis focuses on how immigrant communities navigate racialized America and define
+what it means to be successful. An additional project I am working on is understanding how Asian Americans navigate the racial binary
+in the U.S. South. My second large-scale project will likely seek to understand the experiences of second-generation Asian Americans.     
+- **Race, Space, and Segregation:** Because I seek to make sense of race as a broad social structure, so I am also interested in the
+relational construction of race and its connection with space and place. My projects in this strand include understanding resegregation 
+and white flight in the South, the racialized construction of various educational concepts, and racialized boundaries. 
+
 
 {% include_relative _includes/publications.md %}
